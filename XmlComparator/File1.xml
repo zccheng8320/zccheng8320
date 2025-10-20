@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+    <userSettings>
+        <XmlComparator.Properties.Settings>
+            <setting name="SQLIP" serializeAs="String">
+                <value>192.168.0.1</value>
+            </setting>
+            <setting name="Port" serializeAs="String">
+                <value>1433</value>
+            </setting>
+            <setting name="Username" serializeAs="String">
+                <value>user_A</value>
+            </setting>
+        </XmlComparator.Properties.Settings>
+    </userSettings>
+</configuration>
